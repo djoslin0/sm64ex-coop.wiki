@@ -20,4 +20,6 @@ This list may include any new build options added to the `unstable` branch.
 | `EXTERNAL_DATA`     | `0`     | `0`, `1`                            | If `1`, load textures and soundbanks from external files. Allows you to use texture packs. The default data is copied to a `res` folder next to the produced executable.                                                             |
 | `DISCORD_SDK`       | `1`     | `0`, `1`                            | If `1`, enable Discord server hosting/joining.                                                                                                                                                      |
 
+***
+
 This page is forked from [sm64ex's wiki page](https://github.com/sm64pc/sm64ex/wiki/Build-options).
