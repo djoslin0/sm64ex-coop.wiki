@@ -57,3 +57,7 @@ Run `make` to build. To turn certain features on and off, append any needed [bui
 ```
 make -j4
 ```
+
+***
+
+This page is forked from [sm64ex's wiki page](https://github.com/sm64pc/sm64ex/wiki/Compiling-on-Linux).
