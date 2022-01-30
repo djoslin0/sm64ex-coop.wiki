@@ -8,7 +8,7 @@ Follow the Homebrew installation instructions [here](https://brew.sh/), pasting 
 After installing homebrew, enter this command in the terminal to install packages necessary to build sm64ex:
 
 ```
-brew install make mingw-w64 gcc sdl2 pkg-config glew glfw3 libusb audiofile
+brew install make mingw-w64 gcc gcc@9 sdl2 pkg-config glew glfw3 libusb audiofile coreutils
 ```
 
 ### Obtain the source code.
