@@ -24,7 +24,9 @@ This program compiles multiple different SM64 projects, and allows you to custom
 
 You can also compile the traditional way by downloading all of the necessary tools and using the terminal.
 
-https://github.com/djoslin0/sm64ex-coop/wiki
+* [Windows](https://github.com/djoslin0/sm64ex-coop/wiki/Compiling-on-Windows)
+* [Linux](https://github.com/djoslin0/sm64ex-coop/wiki/Compiling-on-Linux)
+* [Mac](https://github.com/djoslin0/sm64ex-coop/wiki/Compiling-on-MacOS-(Intel))
 
 ---
 
