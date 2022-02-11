@@ -28,4 +28,4 @@ https://github.com/djoslin0/sm64ex-coop/wiki
 
 ---
 
-After you get it working, you can read more info on hosting and joining here.
+After you get it working, you can read more info on hosting and joining [here](https://github.com/djoslin0/sm64ex-coop/wiki/Hosting-and-Joining).
