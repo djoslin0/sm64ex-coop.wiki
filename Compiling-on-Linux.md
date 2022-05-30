@@ -2,6 +2,13 @@
 ## Note to Windows users
 Do not attempt to use this guide to compile Windows binaries under WSL or Linux. It will not work. Use the "Compiling on Windows" guide.
 
+### Obtain the source code.
+
+```
+git clone https://github.com/djoslin0/sm64ex-coop.git
+cd sm64ex-coop
+```
+
 ## Copy baserom(s) for asset extraction
 
 For each version (jp/us/eu) that you want to build an executable for, put an existing ROM at
