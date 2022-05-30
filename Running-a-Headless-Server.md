@@ -1,7 +1,7 @@
 ## Running a headless server
 You can compile sm64ex-coop as a headless server.
 To compile a headless server, follow the steps to compile on your platform.   
-Use the build flags `RENDER_API=DUMMY AUDIO_API=DUMMY CONTROLLER_API=`   
+Use the build flag `HEADLESS=1`   
 
 Run the server from the command line using the argument `--server <PORT>`  
 Example: `./build/us_pc/sm64.us.f3dex2e.exe --server 7777`     
