@@ -58,6 +58,17 @@ sudo xbps-install -S base-devel python3 SDL2-devel glew-devel
 sudo xbps-install -S base-devel python3 SDL2-devel-32bit glew-devel-32bit
 ```
 
+### Nix OS
+It is recommended you create a nix-shell enviroment for compiling it. Create a file called whatever you want.nix and insert
+```
+{ pkgs ? import <nixpkgs> {} }:
+  pkgs.mkShell {
+    # nativeBuildInputs is usually what you want -- tools you need to run
+    nativeBuildInputs = [ pkgs.gcc pkgs.python310 pkgs.SDL2 pkgs.glew pkgs.zlib pkgs.git];
+}
+```
+then run nix-shell name.nix
+
 ## Build the executable.
 
 Run `make` to build. To turn certain features on and off, append any needed [build flags](https://github.com/djoslin0/sm64ex-coop/wiki/Build-Options) to your `make` invocation like so:
