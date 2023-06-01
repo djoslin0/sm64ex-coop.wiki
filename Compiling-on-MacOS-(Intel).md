@@ -18,6 +18,13 @@ git clone https://github.com/djoslin0/sm64ex-coop.git
 cd sm64ex-coop
 ```
 
+### Assembling libjuice (optional for 10.15 and above).
+
+Run the following script to compile the libjuice library:
+```
+sh tools/mac-intel-essential.sh
+```
+
 ### Copy baserom(s) for asset extraction.
 
 For each version (jp/us/eu) that you want to build an executable for, put an existing ROM at
