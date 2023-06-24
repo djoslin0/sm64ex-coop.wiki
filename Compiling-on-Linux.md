@@ -26,36 +26,36 @@ The build system has the following package requirements:
 
 ### Debian / Ubuntu - targeting 32 bits
 ```
-sudo apt install build-essential git python3 libglew-dev:i386 libsdl2-dev:i386
+sudo apt install build-essential git python3 libglew-dev:i386 libsdl2-dev:i386 libz-dev:i386
 ```
 ### Debian / Ubuntu - targeting 64 bits
 ```
-sudo apt install build-essential git python3 libglew-dev libsdl2-dev
+sudo apt install build-essential git python3 libglew-dev libsdl2-dev libz-dev
 ```
 ### Fedora - targeting 64 bits
 ```
-sudo dnf install make gcc python3 glew-devel SDL2-devel
+sudo dnf install make gcc python3 glew-devel SDL2-devel libz-dev
 ```
 ### Fedora - targeting 32 bits
 ```
-sudo dnf install python3.i686 glew-devel.i686 SDL2-devel.i686
+sudo dnf install python3.i686 glew-devel.i686 SDL2-devel.i686 libz-dev.i686
 ```
 ### Arch Linux
 There is an AUR package (courtesy of @narukeh) avaliable under the name [sm64pc-git](https://aur.archlinux.org/packages/sm64pc-git/). Install it using your AUR helper of choice.
 
 If you want to build it yourself:
 ```
-sudo pacman -S base-devel python sdl2 glew
+sudo pacman -S base-devel python sdl2 glew libz-dev
 ```
 
 ### Void Linux - targeting 64 bits
 ```
-sudo xbps-install -S base-devel python3 SDL2-devel glew-devel
+sudo xbps-install -S base-devel python3 SDL2-devel glew-devel libz-dev
 ```
 
 ### Void Linux - targeting 32 bits
 ```
-sudo xbps-install -S base-devel python3 SDL2-devel-32bit glew-devel-32bit
+sudo xbps-install -S base-devel python3 SDL2-devel-32bit glew-devel-32bit libz-dev-32bit
 ```
 
 ### Nix OS
