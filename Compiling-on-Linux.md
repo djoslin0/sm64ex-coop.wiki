@@ -45,7 +45,7 @@ There is an AUR package (courtesy of @narukeh) avaliable under the name [sm64pc-
 
 If you want to build it yourself:
 ```
-sudo pacman -S base-devel python sdl2 glew libz-dev
+sudo pacman -S base-devel python sdl2 glew zlib-devel
 ```
 
 ### Void Linux - targeting 64 bits
