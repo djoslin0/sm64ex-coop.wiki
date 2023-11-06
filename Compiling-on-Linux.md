@@ -34,11 +34,11 @@ sudo apt install build-essential git python3 libglew-dev libsdl2-dev libz-dev
 ```
 ### Fedora - targeting 64 bits
 ```
-sudo dnf install make gcc python3 glew-devel SDL2-devel libz-dev
+sudo dnf install make gcc python3 glew-devel SDL2-devel zlib-devel
 ```
 ### Fedora - targeting 32 bits
 ```
-sudo dnf install python3.i686 glew-devel.i686 SDL2-devel.i686 libz-dev.i686
+sudo dnf install python3.i686 glew-devel.i686 SDL2-devel.i686 zlib-devel.i686
 ```
 ### Arch Linux
 There is an AUR package (courtesy of @narukeh) avaliable under the name [sm64pc-git](https://aur.archlinux.org/packages/sm64pc-git/). Install it using your AUR helper of choice.
