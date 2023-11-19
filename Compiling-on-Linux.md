@@ -12,9 +12,7 @@ cd sm64ex-coop
 ## Copy baserom(s) for asset extraction
 
 For each version (jp/us/eu) that you want to build an executable for, put an existing ROM at
-`./baserom.<version>.z64` for asset extraction.
-
-**NOTE:** Only the us version is currently supported on coop.
+`./baserom.<version>.z64` for asset extraction. The US version is recommended.
 
 ## Install build dependencies
 
