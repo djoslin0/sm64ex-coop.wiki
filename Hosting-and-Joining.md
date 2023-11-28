@@ -35,4 +35,4 @@ The default port is `7777`.  The protocol to forward is `UDP`.
 
 You can open two windows connect to yourself by using the IP address `127.0.0.1`. But you can't control both windows at this time.
 
-*Instructions on how to use Hamachi*: https://www.youtube.com/watch?v=rJITMZD9p6M
+*Instructions on how to use Hamachi*: https://youtu.be/t_vlEITiOmo
