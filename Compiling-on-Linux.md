@@ -32,7 +32,7 @@ sudo apt install build-essential git python3 libglew-dev libsdl2-dev libz-dev
 ```
 ### Fedora - targeting 64 bits
 ```
-sudo dnf install make gcc python3 glew-devel SDL2-devel zlib-devel
+sudo dnf install make gcc g++ python3 glew-devel SDL2-devel zlib-devel
 ```
 ### Fedora - targeting 32 bits
 ```
